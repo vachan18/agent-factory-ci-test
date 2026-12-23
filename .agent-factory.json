@@ -149,7 +149,7 @@
   "hooks": {
     ".claude/hooks/guard.py": {
       "source": "examples/hooks/guard.py",
-      "sha256": "c78bbc805501d76d2f7f6cd31a62ccc96ab405aa3b514e33d8ee4de9dceaae1f"
+      "sha256": "162487a04b9eedaeaf47aacfe27a1715af182e393277ec1872e892e427008ac1"
     },
     ".claude/settings.json": {
       "source": "examples/hooks/claude-settings.json",
