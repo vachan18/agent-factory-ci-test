@@ -1,0 +1,159 @@
+{
+  "factory_version": "0.9.1",
+  "files": {
+    ".claude/skills/ai-security-threat-modeling/SKILL.md": {
+      "source": ".agents/skills/ai-security-threat-modeling/SKILL.md",
+      "sha256": "a6e0e2e9696bbdad25d64989377a2d6c23e8826c4b0304d7e5e0d026ed56f487"
+    },
+    ".claude/skills/api-design/SKILL.md": {
+      "source": ".agents/skills/api-design/SKILL.md",
+      "sha256": "2ae1ff89dcf7f5bfe809010965a9d5fd6187ed93437babb258225ae89aa78e6e"
+    },
+    ".claude/skills/code-review/SKILL.md": {
+      "source": ".agents/skills/code-review/SKILL.md",
+      "sha256": "f4f3bd8b36a5a7537c30252d000b25191d61993c02ac231fd75fab65049d8ee2"
+    },
+    ".claude/skills/context-engineering/SKILL.md": {
+      "source": ".agents/skills/context-engineering/SKILL.md",
+      "sha256": "35c21456b549ea2cee4b36a4acd40d5c57da91ee9d2630c32cdb4d0cc41a36ab"
+    },
+    ".claude/skills/database-design/SKILL.md": {
+      "source": ".agents/skills/database-design/SKILL.md",
+      "sha256": "327900deabc75a30a2e779f7c54bfe9129abd128aeee284f255039787f7f0233"
+    },
+    ".claude/skills/debugging/SKILL.md": {
+      "source": ".agents/skills/debugging/SKILL.md",
+      "sha256": "b935387f6557d02f874f2331910e5146b951978d636ed70f0d0ece6a655bb92c"
+    },
+    ".claude/skills/finishing-a-branch/SKILL.md": {
+      "source": ".agents/skills/finishing-a-branch/SKILL.md",
+      "sha256": "c0337e0a72ee9e46eb46caaa3d9e20ff23deb4555ab541b6c996e0ec9f48999e"
+    },
+    ".claude/skills/git-worktrees/SKILL.md": {
+      "source": ".agents/skills/git-worktrees/SKILL.md",
+      "sha256": "dba9f35ac5a32bb90ae534047406c9dc132031968ac01e99eff51ae30b9da5e1"
+    },
+    ".claude/skills/harness-engineering/SKILL.md": {
+      "source": ".agents/skills/harness-engineering/SKILL.md",
+      "sha256": "3d6209f89bf6da1bbb1013b2c59c98d0093e2b9a557a51d513705d9c7e49b695"
+    },
+    ".claude/skills/implementation-planning/SKILL.md": {
+      "source": ".agents/skills/implementation-planning/SKILL.md",
+      "sha256": "2b18c640e944f9e81ed910ac695ebf8d008502ecb0a559e0c004b39572aee495"
+    },
+    ".claude/skills/karpathy-guidelines/SKILL.md": {
+      "source": ".agents/skills/karpathy-guidelines/SKILL.md",
+      "sha256": "36643eb93c2b77d71c6e531fab19f9d493cfcd93a16e6e07619af6021d7b3371"
+    },
+    ".claude/skills/pr-ticket-quality/SKILL.md": {
+      "source": ".agents/skills/pr-ticket-quality/SKILL.md",
+      "sha256": "5192e9954c9f4c7563ab5f538c1ea434dfc338a8b31ef87ecb1328f08a65c708"
+    },
+    ".claude/skills/receiving-code-review/SKILL.md": {
+      "source": ".agents/skills/receiving-code-review/SKILL.md",
+      "sha256": "c12ef3b94077329778917cf9157931e8bc2c1737da1383016e4223a8eaebdc57"
+    },
+    ".claude/skills/release/SKILL.md": {
+      "source": ".agents/skills/release/SKILL.md",
+      "sha256": "95fd3a0b5f9feb34d652a9ad666e2353b2ee6e8e5fbd82a9d8e70db105c5ec42"
+    },
+    ".claude/skills/requirements-discovery/SKILL.md": {
+      "source": ".agents/skills/requirements-discovery/SKILL.md",
+      "sha256": "db61bd5b77d328a39c663c6262e94127530894144880b06e7b04e140c347cc0e"
+    },
+    ".claude/skills/specification-design/SKILL.md": {
+      "source": ".agents/skills/specification-design/SKILL.md",
+      "sha256": "ff5830a914cc07905746da9e18cc5ad8b5d19568c8b3a1b6513b1ee71dad4e6e"
+    },
+    ".claude/skills/subagent-driven-development/SKILL.md": {
+      "source": ".agents/skills/subagent-driven-development/SKILL.md",
+      "sha256": "e4151a58228e99da787baad95c5f526937df7a34ca6c343044fba3728e7b0732"
+    },
+    ".claude/skills/test-driven-development/SKILL.md": {
+      "source": ".agents/skills/test-driven-development/SKILL.md",
+      "sha256": "b74b3a808927bca881c1f5d55d1cea24ec4bbb7dcb7113fd9879c84963f11613"
+    },
+    ".claude/skills/testing-evaluation/SKILL.md": {
+      "source": ".agents/skills/testing-evaluation/SKILL.md",
+      "sha256": "8919715599470b931509cf06446e7eb50b8e5eee4230beb3a4d9ad71b671f949"
+    },
+    ".claude/skills/ui-ux-accessibility/SKILL.md": {
+      "source": ".agents/skills/ui-ux-accessibility/SKILL.md",
+      "sha256": "c245742f97c582395930476f8ea231d6d8c09f3c393e0321f8cfc6e7dcb24133"
+    },
+    ".claude/skills/using-agent-factory/SKILL.md": {
+      "source": ".agents/skills/using-agent-factory/SKILL.md",
+      "sha256": "1f01d6120d6532d8504cf5fbb566976fbd32a697995d37daebd8b59ff84275c8"
+    },
+    ".claude/skills/verification-before-completion/SKILL.md": {
+      "source": ".agents/skills/verification-before-completion/SKILL.md",
+      "sha256": "61ef4da3f1e16ebdbf985e680b199a9ddab2f84d75adcb9dc471f57ad1284ddd"
+    },
+    "AGENTS.md": {
+      "source": "instructions/AGENTS.md",
+      "sha256": "cc8a475e7bf646133bf4bd31c79f1f24e36494d65b2128d265f2fee33013cdf7"
+    },
+    "CLAUDE.md": {
+      "source": "instructions/CLAUDE.md",
+      "sha256": "927047a1a0464a5856e235f691256d58662c5fee720df11680054e428eb763e1"
+    },
+    "docs/AI-SDLC.md": {
+      "source": "docs/AI-SDLC.md",
+      "sha256": "a7e533ce239677fa2d46c7fbbb11b8dec85e95bfe380470ad8ec7b5df66b6302"
+    },
+    "docs/ARTIFACT-MATRIX.md": {
+      "source": "docs/ARTIFACT-MATRIX.md",
+      "sha256": "f3372cc5a7427fdb031635b154737e8db1a6ba623d3d5cd162faccc2a1438179"
+    },
+    "templates/adr.md": {
+      "source": "templates/adr.md",
+      "sha256": "9f57719aa964f9cdda4339c8f4744e98a09e803cd7d3566dfa058f11f382d7c8"
+    },
+    "templates/agent-execution.md": {
+      "source": "templates/agent-execution.md",
+      "sha256": "7f4f936b5f3965dd1b0c6b7b41c461ee60062c147f1855cfde0253ccc655d54e"
+    },
+    "templates/context-map.md": {
+      "source": "templates/context-map.md",
+      "sha256": "968d949319ff5b6c4166c3670b3b60a9647aacb72dad8f82bcd5ef31681412a0"
+    },
+    "templates/handoff.md": {
+      "source": "templates/handoff.md",
+      "sha256": "86918ba351199916a1368f70bbfb43b5580ebd5b8f3dad4d4bc7f3a5e488dc3f"
+    },
+    "templates/implementation-plan.md": {
+      "source": "templates/implementation-plan.md",
+      "sha256": "fce832fdf2abaf6f34a40bd9013cff040687c752fdeb963714176dc4c009abb1"
+    },
+    "templates/requirements.md": {
+      "source": "templates/requirements.md",
+      "sha256": "ce9dec76ca62e70d2ed21c6af08c812fac3d3c3c313fea86ef79dd8b79fdc3ec"
+    },
+    "templates/security-threat-model.md": {
+      "source": "templates/security-threat-model.md",
+      "sha256": "e98b6c85873b415129efd653c3188c64fc15f6fb1562bbcc03e6ef49f6de9fcb"
+    },
+    "templates/specification.md": {
+      "source": "templates/specification.md",
+      "sha256": "64c4687ee6467dc9cc2970bd5b94c95e3a127bbc3038c77440dbc1494a402f1d"
+    },
+    "templates/subagent.md": {
+      "source": "templates/subagent.md",
+      "sha256": "bfa33405328f09aa422218294d6312f26aa73ffd360e963d333fcf3c44789b38"
+    },
+    "templates/test-evaluation.md": {
+      "source": "templates/test-evaluation.md",
+      "sha256": "0f7e825a8ad9e66b0e3534f9347133f522319e683b2bfbd79c7b6fef291d7af6"
+    }
+  },
+  "hooks": {
+    ".claude/hooks/guard.py": {
+      "source": "examples/hooks/guard.py",
+      "sha256": "c78bbc805501d76d2f7f6cd31a62ccc96ab405aa3b514e33d8ee4de9dceaae1f"
+    },
+    ".claude/settings.json": {
+      "source": "examples/hooks/claude-settings.json",
+      "sha256": "965cfe99e2de85ca6e31befb9554f03d8df09cb4fc8c36bba44c84d91b6466e4"
+    }
+  }
+}
