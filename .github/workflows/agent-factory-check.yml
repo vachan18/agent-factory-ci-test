@@ -25,7 +25,7 @@ jobs:
         with:
           repository: vachan18/agent-factory
           # CHANGE: the full commit SHA of the Agent Factory version you adopted.
-          ref: 8e2df12e6e33f7dbe3e1fd95e46f07439f53b5ec
+          ref: 3a6082bcdd81631fd132dee48f66c9375dd95f00
           path: agent-factory
           persist-credentials: false
       - name: Set up Python
@@ -34,4 +34,4 @@ jobs:
           python-version: "3.12"
       - name: Check the setup
         # CHANGE: the profile (basic, standard or strict). Add --require for more files.
-        run: python agent-factory/scripts/health_check.py project --profile basic
+        run: python agent-factory/scripts/health_check.py project --profile standard
