@@ -34,4 +34,4 @@ jobs:
           python-version: "3.12"
       - name: Check the setup
         # CHANGE: the profile (basic, standard or strict). Add --require for more files.
-        run: python agent-factory/scripts/health_check.py project --profile basic
+        run: python agent-factory/scripts/health_check.py project --profile basic --require security-threat-model
